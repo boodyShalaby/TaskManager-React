@@ -1,0 +1,74 @@
+/* AuthButton component styles */
+.auth-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info {
+  color: #ecf0f1;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.auth-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.auth-button.login {
+  background-color: #27ae60;
+  color: white;
+}
+
+.auth-button.login:hover {
+  background-color: #229954;
+}
+
+.auth-button.logout {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.auth-button.logout:hover {
+  background-color: #c0392b;
+}
+
+.auth-loading {
+  color: #bdc3c7;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .auth-user {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .user-info {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .auth-button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-user {
+    gap: 5px;
+  }
+
+  .user-info {
+    display: none; /* Hide user name on very small screens */
+  }
+}
